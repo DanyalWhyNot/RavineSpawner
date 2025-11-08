@@ -1,0 +1,13 @@
+name: RavineSpawner
+main: dev.danyul.ravine.RavineSpawnerPlugin
+version: 1.0.0
+api-version: '1.21'
+author: DanyalWhyNot
+commands:
+  spawnravine:
+    description: Spawn a big lava ravine with a connector, waterfalls, and a mineshaft.
+    usage: /spawnravine [--length <blocks>] [--width <blocks>] [--depth <blocks>] [--seed <n>] [--nolava] [--nowater] [--nomineshaft]
+    permission: ravine.spawn
+permissions:
+  ravine.spawn:
+    default: op
